@@ -2,9 +2,9 @@
 using System.Collections.Generic;
 using System.Text;
 
-namespace Myrestaurant.ViewModel
+namespace Myrestaurant.ViewModels.WelcomePages
 {
-    internal class WelcomeViewModel
+    internal class RegisterViewModels
     {
     }
 }

@@ -1,0 +1,9 @@
+<ContentPage x:Class="Myrestaurant.Views.WelcomePages.Login"
+             Title="Login">
+    <VerticalStackLayout>
+        <Label 
+            Text="Welcome to .NET MAUI!"
+            VerticalOptions="Center" 
+            HorizontalOptions="Center" />
+    </VerticalStackLayout>
+</ContentPage>
