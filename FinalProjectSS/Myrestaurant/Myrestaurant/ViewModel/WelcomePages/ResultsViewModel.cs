@@ -4,7 +4,7 @@ using System.Text;
 
 namespace Myrestaurant.ViewModels.WelcomePages
 {
-    internal class MainViewModels
+    internal class ResultsViewModel
     {
     }
 }

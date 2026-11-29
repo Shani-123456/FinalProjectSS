@@ -1,7 +1,8 @@
 ﻿using System.ComponentModel;
 using System.Runtime.CompilerServices;
+using System.Windows.Input;
 
-namespace Myrestaurant.ViewModels;
+namespace ViewModels;
 
 /// <summary>
 /// מחלקת בסיס לכל ה-ViewModels המממשת את ממשק INotifyPropertyChanged
@@ -11,6 +12,16 @@ public abstract class BaseViewModel : INotifyPropertyChanged
 {
     private bool _isLoading;
     private string _title = string.Empty;
+
+    public ICommand NavigateToWelcomeMenuCommand { get; }
+
+    public BaseViewModel()
+    {
+        NavigateToWelcomeMenuCommand = new Command(async () =>
+        {
+            await Shell.Current.GoToAsync("//WelcomeMenu");
+        });
+    }
 
     public event PropertyChangedEventHandler? PropertyChanged;
 
@@ -81,4 +92,3 @@ public abstract class BaseViewModel : INotifyPropertyChanged
 
     #endregion
 }
-

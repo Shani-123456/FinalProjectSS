@@ -1,5 +1,5 @@
-<ContentPage x:Class="Myrestaurant.Views.Main"
-             Title="Main">
+<ContentPage x:Class="Myrestaurant.Views.WelcomePages.AddRatingPage"
+             Title="AddRatingPage">
     <VerticalStackLayout>
         <Label 
             Text="Welcome to .NET MAUI!"

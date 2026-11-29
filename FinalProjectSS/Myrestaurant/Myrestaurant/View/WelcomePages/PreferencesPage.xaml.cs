@@ -1,8 +1,8 @@
 namespace Myrestaurant.Views.WelcomePages;
 
-public partial class Login : ContentPage
+public partial class PreferencesPage : ContentPage
 {
-	public Login()
+	public PreferencesPage()
 	{
 		InitializeComponent();
 	}

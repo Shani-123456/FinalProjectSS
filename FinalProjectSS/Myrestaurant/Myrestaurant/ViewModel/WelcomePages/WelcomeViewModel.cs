@@ -1,6 +1,6 @@
 ﻿using System.Windows.Input;
 
-namespace Myrestaurant.ViewModels.WelcomePages;
+namespace ViewModels;
 
 public class WelcomeViewModel : BaseViewModel
 {

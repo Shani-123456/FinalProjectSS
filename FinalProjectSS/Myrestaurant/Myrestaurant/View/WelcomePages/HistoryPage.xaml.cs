@@ -1,8 +1,8 @@
 namespace Myrestaurant.Views.WelcomePages;
 
-public partial class Register : ContentPage
+public partial class HistoryPage : ContentPage
 {
-	public Register()
+	public HistoryPage()
 	{
 		InitializeComponent();
 	}
