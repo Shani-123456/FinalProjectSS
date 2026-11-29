@@ -7,7 +7,7 @@ public class WelcomeViewModel : BaseViewModel
     public string TitleText { get; } = "myrestaurant";
 
     public string SubtitleText { get; } =
-        "מצאו מסעדה שמתאימה בדיוק למה שחשוב לכם בארוחה הזו - איכות אוכל, מחיר משתלם, מהירות שירות או אווירה.";
+        "מצאו את המסעדה שמתאימה בדיוק למה שחשוב לכם בארוחה הזו - איכות אוכל, מחיר משתלם, מהירות שירות או אווירה.";
 
     public ICommand StartCommand { get; }
 
