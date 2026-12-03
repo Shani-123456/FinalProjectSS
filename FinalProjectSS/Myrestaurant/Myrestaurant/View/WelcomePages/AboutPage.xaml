@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Myrestaurant.Views.AboutPage"
+             FlowDirection="RightToLeft"
+             Title="אודות myrestaurant">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="24" Spacing="14">
+            <Label Text="אודות myrestaurant" FontSize="26" FontAttributes="Bold" />
+            <Label Text="אפליקציית myrestaurant נולדה מתוך צורך אמיתי בזמן טיולים בחו''ל ובארץ: בכל ארוחה המטרה שלנו משתנה." FontSize="16" />
+            <Label Text="לעיתים אנחנו מחפשים ארוחה מהירה וזולה, ולעיתים חשוב לנו בעיקר אוכל איכותי ושירות ברמה גבוהה בלי קשר למחיר." FontSize="16" />
+            <Label Text="המערכת מאפשרת לדרג מסעדות לפי אוכל, שירות ומחיר, ולמצוא בתוך שניות את 10 המסעדות שהכי מתאימות להעדפות שלך באותו רגע." FontSize="16" />
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>
