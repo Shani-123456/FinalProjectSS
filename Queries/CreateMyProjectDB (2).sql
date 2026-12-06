@@ -1,4 +1,4 @@
-﻿CREATE TABLE IF NOT EXISTS Users (
+CREATE TABLE Users (
     Id INTEGER PRIMARY KEY AUTOINCREMENT,
     Username TEXT NOT NULL UNIQUE,
     PasswordHash TEXT NOT NULL,
@@ -7,16 +7,16 @@
     CreatedAt TEXT NOT NULL DEFAULT CURRENT_TIMESTAMP
 );
 
-CREATE TABLE IF NOT EXISTS Restaurants (
+CREATE TABLE Restaurants (
     Id INTEGER PRIMARY KEY AUTOINCREMENT,
     Name TEXT NOT NULL,
     Location TEXT NOT NULL,
     CreatedAt TEXT NOT NULL DEFAULT CURRENT_TIMESTAMP
 );
 
-CREATE INDEX IF NOT EXISTS IX_Restaurants_Location ON Restaurants (Location);
+CREATE INDEX IX_Restaurants_Location ON Restaurants (Location);
 
-CREATE TABLE IF NOT EXISTS Ratings (
+CREATE TABLE Ratings (
     Id INTEGER PRIMARY KEY AUTOINCREMENT,
     RestaurantId INTEGER NOT NULL,
     UserId INTEGER NULL,
@@ -28,4 +28,4 @@ CREATE TABLE IF NOT EXISTS Ratings (
     FOREIGN KEY (UserId) REFERENCES Users (Id) ON DELETE SET NULL
 );
 
-CREATE INDEX IF NOT EXISTS IX_Ratings_RestaurantId ON Ratings (RestaurantId);
+CREATE INDEX IX_Ratings_RestaurantId ON Ratings (RestaurantId);
