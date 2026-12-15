@@ -3,7 +3,7 @@
 namespace Myrestaurant.Model
 {
     /// One row in the "my ratings" history screen: a rating the logged-in user gave,
-    /// together with the restaurant's name and location. Filled straight from a SQL JOIN.
+    /// together with led straight from a SQL JOIN.
     public class RatingHistoryItem
     {
         public int RatingId { get; set; }
