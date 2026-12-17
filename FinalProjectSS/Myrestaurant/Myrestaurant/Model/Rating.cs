@@ -5,15 +5,14 @@ namespace Myrestaurant.Model
     [Table("Ratings")]
     public class Rating
     {
-        public const int MinScore = 1;
-        public const int MaxScore = 10;
+        //דירוגים
 
         [PrimaryKey, AutoIncrement]
         public int Id { get; set; }
 
         [Indexed, NotNull]
         public int RestaurantId { get; set; }
-
+        //? זה יכול להיות כם NULL
         public int? UserId { get; set; }
 
         public int Food { get; set; }
